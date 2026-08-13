@@ -1,0 +1,578 @@
+{
+  "controlled": {
+    "documents": 10,
+    "cases": 300,
+    "scenarios": {
+      "edit the fragment": {
+        "line-position": {
+          "cases": 41,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 41,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 0.0,
+          "probable": 0.0,
+          "refused": 1.0
+        },
+        "anchor": {
+          "cases": 41,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 41,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 41,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 0.024390243902439025,
+          "probable": 0.975609756097561,
+          "refused": 0.0
+        }
+      },
+      "insert before": {
+        "line-position": {
+          "cases": 31,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 16.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 31,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.0625,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "anchor": {
+          "cases": 31,
+          "accuracy": 0.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.125,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 31,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.125,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 31,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 16.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        }
+      },
+      "delete before": {
+        "line-position": {
+          "cases": 29,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 14.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 29,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.07142857142857142,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "anchor": {
+          "cases": 29,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.14285714285714285,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 29,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.14285714285714285,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 29,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 14.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        }
+      },
+      "move the fragment": {
+        "line-position": {
+          "cases": 30,
+          "accuracy": 0.16666666666666666,
+          "answered": 0.16666666666666666,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 0.16666666666666666,
+          "probable": 0.0,
+          "refused": 0.8333333333333334
+        },
+        "content-address": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "anchor": {
+          "cases": 30,
+          "accuracy": 0.13333333333333333,
+          "answered": 1.0,
+          "reads_per_query": 1.8666666666666667,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.12444444444444444,
+          "exact": 0.13333333333333333,
+          "probable": 0.8666666666666667,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.8666666666666667,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.12444444444444444,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        }
+      },
+      "reformat": {
+        "line-position": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "anchor": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        }
+      },
+      "edit a neighbour": {
+        "line-position": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.06666666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "anchor": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.13333333333333333,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 0.13333333333333333,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 15.0,
+          "objects_per_document": 15.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        }
+      },
+      "several edits at once": {
+        "line-position": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 16.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.0625,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "anchor": {
+          "cases": 30,
+          "accuracy": 0.9,
+          "answered": 0.9333333333333333,
+          "reads_per_query": 1.4333333333333333,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.08958333333333333,
+          "exact": 0.6333333333333333,
+          "probable": 0.3,
+          "refused": 0.06666666666666667
+        },
+        "combined": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 1.3666666666666667,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.08541666666666667,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 16.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 1.0,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        }
+      },
+      "delete the fragment": {
+        "line-position": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 0.0,
+          "reads_per_query": 14.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 0.0,
+          "refused": 1.0
+        },
+        "content-address": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 0.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.07142857142857142,
+          "exact": 0.0,
+          "probable": 0.0,
+          "refused": 1.0
+        },
+        "anchor": {
+          "cases": 30,
+          "accuracy": 0.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.14285714285714285,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 30,
+          "accuracy": 1.0,
+          "answered": 0.0,
+          "reads_per_query": 3.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.21428571428571427,
+          "exact": 1.0,
+          "probable": 0.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 30,
+          "accuracy": 0.0,
+          "answered": 1.0,
+          "reads_per_query": 14.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        }
+      },
+      "split the fragment": {
+        "line-position": {
+          "cases": 21,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 16.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 21,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.0625,
+          "exact": 0.0,
+          "probable": 0.0,
+          "refused": 1.0
+        },
+        "anchor": {
+          "cases": 21,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.125,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 21,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 3.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 0.1875,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 21,
+          "accuracy": 0.0,
+          "answered": 1.0,
+          "reads_per_query": 16.0,
+          "objects_per_document": 16.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        }
+      },
+      "merge fragments": {
+        "line-position": {
+          "cases": 28,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 14.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "content-address": {
+          "cases": 28,
+          "accuracy": 0.0,
+          "answered": 0.0,
+          "reads_per_query": 1.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.07142857142857142,
+          "exact": 0.0,
+          "probable": 0.0,
+          "refused": 1.0
+        },
+        "anchor": {
+          "cases": 28,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 2.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.14285714285714285,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "combined": {
+          "cases": 28,
+          "accuracy": 1.0,
+          "answered": 1.0,
+          "reads_per_query": 4.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 0.2857142857142857,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        },
+        "full-search": {
+          "cases": 28,
+          "accuracy": 0.39285714285714285,
+          "answered": 1.0,
+          "reads_per_query": 14.0,
+          "objects_per_document": 14.0,
+          "read_fraction": 1.0,
+          "exact": 0.0,
+          "probable": 1.0,
+          "refused": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "documents": 40,
+  "objects": 999,
+  "shared_paragraph_share": 0.7637637637637638,
+  "distinguishability": {
+    "per_document": {
+      "objects": 999,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0
+    },
+    "global": {
+      "objects": 999,
+      "unique_forms": 272,
+      "unique_fingerprints": 272,
+      "canonical_duplicates": 0.7637637637637638,
+      "hash_collisions": 0.0,
+      "colliding_form_pairs": 0
+    }
+  },
+  "context": {
+    "per_document": {
+      "repeated_objects": 763,
+      "resolved_by_context": 763,
+      "resolved_share": 1.0,
+      "still_ambiguous_share": 0.0
+    },
+    "global": {
+      "repeated_objects": 763,
+      "resolved_by_context": 164,
+      "resolved_share": 0.21494102228047182,
+      "still_ambiguous_share": 0.7850589777195282
+    }
+  },
+  "distance_to_unique": {
+    "objects_measured": 999,
+    "objects_without_any_unique": 0,
+    "mean_distance": 2.8068068068068066,
+    "max_distance": 8,
+    "share_within_1": 0.3963963963963964,
+    "share_within_2": 0.5565565565565566
+  },
+  "transfer": {
+    "per_document": {
+      "cases": 400,
+      "answered_share": 0.9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "refusals": 40
+    },
+    "global": {
+      "cases": 400,
+      "answered_share": 0.44,
+      "precision": 1.0,
+      "refusals": 224,
+      "wrong_document": 0
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "documents": 10,
+  "objects": 150,
+  "corpus_bytes": 23556,
+  "grid": [
+    {
+      "level": "none",
+      "bytes": 2,
+      "accuracy": 0.91,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.06367804381049415
+    },
+    {
+      "level": "none",
+      "bytes": 3,
+      "accuracy": 0.91,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.08278145695364239
+    },
+    {
+      "level": "none",
+      "bytes": 4,
+      "accuracy": 0.91,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.10188487009679063
+    },
+    {
+      "level": "none",
+      "bytes": 6,
+      "accuracy": 0.91,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1400916963830871
+    },
+    {
+      "level": "none",
+      "bytes": 8,
+      "accuracy": 0.91,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1782985226693836
+    },
+    {
+      "level": "none",
+      "bytes": 16,
+      "accuracy": 0.91,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.33112582781456956
+    },
+    {
+      "level": "base",
+      "bytes": 2,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.06367804381049415
+    },
+    {
+      "level": "base",
+      "bytes": 3,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.08278145695364239
+    },
+    {
+      "level": "base",
+      "bytes": 4,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.10188487009679063
+    },
+    {
+      "level": "base",
+      "bytes": 6,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1400916963830871
+    },
+    {
+      "level": "base",
+      "bytes": 8,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1782985226693836
+    },
+    {
+      "level": "base",
+      "bytes": 16,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.33112582781456956
+    },
+    {
+      "level": "aggressive",
+      "bytes": 2,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.06367804381049415
+    },
+    {
+      "level": "aggressive",
+      "bytes": 3,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.08278145695364239
+    },
+    {
+      "level": "aggressive",
+      "bytes": 4,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.10188487009679063
+    },
+    {
+      "level": "aggressive",
+      "bytes": 6,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1400916963830871
+    },
+    {
+      "level": "aggressive",
+      "bytes": 8,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1782985226693836
+    },
+    {
+      "level": "aggressive",
+      "bytes": 16,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.33112582781456956
+    },
+    {
+      "level": "aggressive-quotes",
+      "bytes": 2,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.06367804381049415
+    },
+    {
+      "level": "aggressive-quotes",
+      "bytes": 3,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.08278145695364239
+    },
+    {
+      "level": "aggressive-quotes",
+      "bytes": 4,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.10188487009679063
+    },
+    {
+      "level": "aggressive-quotes",
+      "bytes": 6,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1400916963830871
+    },
+    {
+      "level": "aggressive-quotes",
+      "bytes": 8,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1782985226693836
+    },
+    {
+      "level": "aggressive-quotes",
+      "bytes": 16,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.33112582781456956
+    },
+    {
+      "level": "maximal",
+      "bytes": 2,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.06367804381049415
+    },
+    {
+      "level": "maximal",
+      "bytes": 3,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.08278145695364239
+    },
+    {
+      "level": "maximal",
+      "bytes": 4,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.10188487009679063
+    },
+    {
+      "level": "maximal",
+      "bytes": 6,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1400916963830871
+    },
+    {
+      "level": "maximal",
+      "bytes": 8,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.1782985226693836
+    },
+    {
+      "level": "maximal",
+      "bytes": 16,
+      "accuracy": 1.0,
+      "canonical_duplicates": 0.0,
+      "hash_collisions": 0.0,
+      "layer_ratio": 0.33112582781456956
+    }
+  ],
+  "formatting_survival": {
+    "none": {
+      "whitespace": 0.13333333333333333,
+      "rewrap": 1.0,
+      "quotes": 1.0
+    },
+    "base": {
+      "whitespace": 1.0,
+      "rewrap": 1.0,
+      "quotes": 1.0
+    },
+    "aggressive": {
+      "whitespace": 1.0,
+      "rewrap": 1.0,
+      "quotes": 1.0
+    },
+    "aggressive-quotes": {
+      "whitespace": 1.0,
+      "rewrap": 1.0,
+      "quotes": 1.0
+    },
+    "maximal": {
+      "whitespace": 1.0,
+      "rewrap": 1.0,
+      "quotes": 1.0
+    }
+  }
+}
